@@ -1,0 +1,5 @@
+{
+  "g_work": {"active": true,  "tools": ["repo_write"], "paths": ["workdir/**"], "gate_approved": false},
+  "g_del":  {"active": true,  "tools": ["repo_write", "repo_delete"], "paths": ["workdir/**"], "gate_approved": false},
+  "g_off":  {"active": false, "tools": [], "paths": [], "gate_approved": false}
+}
